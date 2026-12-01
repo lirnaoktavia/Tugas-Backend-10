@@ -1,0 +1,232 @@
+2026-11-24 15:04:53,551 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-24 15:04:53,552 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-24 15:04:53,557 [INFO] werkzeug:  * Restarting with stat
+2026-11-24 15:04:54,632 [WARNING] werkzeug:  * Debugger is active!
+2026-11-24 15:04:54,636 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-24 15:07:21,578 [INFO] werkzeug: 127.0.0.1 - - [24/Nov/2026 15:07:21] "POST /api/v1/auth-val/register HTTP/1.1" 201 -
+2026-11-25 08:24:25,529 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-25 08:24:25,530 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-25 08:24:25,535 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 08:24:26,744 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 08:24:26,750 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 08:26:50,450 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-25 08:26:50,450 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-25 08:26:50,453 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 08:26:51,474 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 08:26:51,479 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 08:28:45,230 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-25 08:28:45,230 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-25 08:28:45,233 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 08:28:46,295 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 08:28:46,299 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 08:30:44,938 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\run.py', reloading
+2026-11-25 08:30:45,195 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 08:30:46,418 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 08:30:46,422 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 08:30:52,992 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-25 08:30:52,993 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-25 08:30:52,996 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 08:30:53,950 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 08:30:53,953 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 08:36:18,373 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\routes\\lahan_routes.py', reloading
+2026-11-25 08:36:18,575 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 08:36:19,822 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 08:36:19,827 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 08:37:56,030 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\routes\\tanaman_routes.py', reloading
+2026-11-25 08:37:56,196 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 08:37:57,173 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 08:37:57,177 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 08:42:35,607 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\schemas\\pertanian_schema.py', reloading
+2026-11-25 08:42:35,782 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 08:42:37,005 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 08:42:37,010 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 08:42:43,197 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\schemas\\pertanian_schema.py', reloading
+2026-11-25 08:42:43,377 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 08:42:44,375 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 08:42:44,379 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 08:43:25,343 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\routes\\petani_routes.py', reloading
+2026-11-25 08:43:25,503 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 08:43:26,658 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 08:43:26,661 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 08:44:02,533 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\routes\\lahan_routes.py', reloading
+2026-11-25 08:44:02,700 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 08:44:03,881 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 08:44:03,886 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 08:44:31,554 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\routes\\petani_routes.py', reloading
+2026-11-25 08:44:31,724 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 09:07:48,477 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-25 09:07:48,477 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-25 09:07:48,480 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 09:07:49,591 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 09:07:49,595 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 09:12:18,531 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\run.py', reloading
+2026-11-25 09:12:18,702 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 09:12:19,852 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 09:12:19,857 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 09:15:30,207 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\services\\lahan_service.py', reloading
+2026-11-25 09:15:30,389 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 09:15:31,505 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 09:15:31,510 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 09:16:19,637 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\schemas\\pertanian_schema.py', reloading
+2026-11-25 09:16:19,802 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 09:16:20,912 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 09:16:20,915 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 09:17:03,936 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\routes\\lahan_routes.py', reloading
+2026-11-25 09:17:04,109 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 09:17:05,429 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 09:17:05,433 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 09:17:28,712 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-25 09:17:28,712 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-25 09:17:28,714 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 09:17:29,888 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 09:17:29,891 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 09:18:43,513 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\run.py', reloading
+2026-11-25 09:18:43,687 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 09:18:44,975 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 09:18:44,980 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-25 09:19:08,514 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-25 09:19:08,515 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-25 09:19:08,517 [INFO] werkzeug:  * Restarting with stat
+2026-11-25 09:19:09,681 [WARNING] werkzeug:  * Debugger is active!
+2026-11-25 09:19:09,685 [INFO] werkzeug:  * Debugger PIN: 931-338-365
+2026-11-26 12:49:54,199 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-26 12:49:54,200 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-26 12:49:54,202 [INFO] werkzeug:  * Restarting with stat
+2026-11-26 12:49:55,379 [WARNING] werkzeug:  * Debugger is active!
+2026-11-26 12:49:55,384 [INFO] werkzeug:  * Debugger PIN: 610-401-341
+2026-11-26 13:16:19,840 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 13:16:19] "GET /api/v1/petani HTTP/1.1" 200 -
+2026-11-26 13:27:53,117 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 13:27:53] "PUT /api/v1/petani HTTP/1.1" 405 -
+2026-11-26 13:28:44,723 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 13:28:44] "POST /api/v1/petani HTTP/1.1" 422 -
+2026-11-26 13:50:30,985 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 13:50:30] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 13:55:31,479 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 13:55:31] "POST /api/v1/petani HTTP/1.1" 422 -
+2026-11-26 14:02:12,161 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 14:02:12] "POST /api/v1/auth-val/register HTTP/1.1" 422 -
+2026-11-26 14:03:41,378 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 14:03:41] "GET /api/v1/petani-tidak-ada HTTP/1.1" 404 -
+2026-11-26 14:03:48,374 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 14:03:48] "GET /api/v1/petani HTTP/1.1" 200 -
+2026-11-26 14:04:46,974 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 14:04:46] "GET /api/v1/petani-tidak-ada HTTP/1.1" 404 -
+2026-11-26 14:28:13,635 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 14:28:13] "GET /api/v1/auth-val/register HTTP/1.1" 405 -
+2026-11-26 14:28:25,827 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 14:28:25] "POST /api/v1/auth-val/register HTTP/1.1" 201 -
+2026-11-26 14:30:22,938 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 14:30:22] "POST /api/v1/auth-val/register HTTP/1.1" 422 -
+2026-11-26 14:32:50,891 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 14:32:50] "POST /api/v1/auth-val/register HTTP/1.1" 422 -
+2026-11-26 14:35:06,406 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 14:35:06] "POST /api/v1/auth-val/register HTTP/1.1" 422 -
+2026-11-26 14:35:37,495 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 14:35:37] "POST /api/v1/auth-val/register HTTP/1.1" 422 -
+2026-11-26 14:38:41,129 [INFO] werkzeug:  * Detected change in 'c:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\schemas\\user_schema.py', reloading
+2026-11-26 14:38:41,588 [INFO] werkzeug:  * Restarting with stat
+2026-11-26 14:41:33,265 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-26 14:41:33,265 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-26 14:41:33,268 [INFO] werkzeug:  * Restarting with stat
+2026-11-26 14:41:34,447 [WARNING] werkzeug:  * Debugger is active!
+2026-11-26 14:41:34,453 [INFO] werkzeug:  * Debugger PIN: 610-401-341
+2026-11-26 14:41:40,851 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 14:41:40] "POST /api/v1/auth-val/register HTTP/1.1" 400 -
+2026-11-26 15:00:40,387 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 15:00:40] "POST /api/v1/auth-val/register HTTP/1.1" 201 -
+2026-11-26 15:02:34,421 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 15:02:34] "POST /api/v1/auth-val/register HTTP/1.1" 422 -
+2026-11-26 15:03:59,162 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 15:03:59] "POST /api/v1/auth-val/register HTTP/1.1" 422 -
+2026-11-26 15:05:13,276 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 15:05:13] "POST /api/v1/auth-val/register HTTP/1.1" 400 -
+2026-11-26 15:09:40,966 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 15:09:40] "GET /api/v1 HTTP/1.1" 404 -
+2026-11-26 15:12:33,080 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 15:12:33] "DELETE /api/v1/auth-val/register HTTP/1.1" 405 -
+2026-11-26 15:15:38,660 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 15:15:38] "POST /api/v1/petani HTTP/1.1" 422 -
+2026-11-26 19:19:31,276 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-26 19:19:31,277 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-26 19:19:31,282 [INFO] werkzeug:  * Restarting with stat
+2026-11-26 19:19:33,812 [WARNING] werkzeug:  * Debugger is active!
+2026-11-26 19:19:33,823 [INFO] werkzeug:  * Debugger PIN: 855-996-147
+2026-11-26 19:21:52,338 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-26 19:21:52,339 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-26 19:21:52,345 [INFO] werkzeug:  * Restarting with stat
+2026-11-26 19:21:54,707 [WARNING] werkzeug:  * Debugger is active!
+2026-11-26 19:21:54,719 [INFO] werkzeug:  * Debugger PIN: 855-996-147
+2026-11-26 19:26:30,439 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\routes\\validation_routes.py', reloading
+2026-11-26 19:26:30,769 [INFO] werkzeug:  * Restarting with stat
+2026-11-26 19:26:33,273 [WARNING] werkzeug:  * Debugger is active!
+2026-11-26 19:26:33,279 [INFO] werkzeug:  * Debugger PIN: 855-996-147
+2026-11-26 19:29:56,346 [INFO] werkzeug:  * Detected change in 'C:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\run.py', reloading
+2026-11-26 19:29:56,724 [INFO] werkzeug:  * Restarting with stat
+2026-11-26 19:29:59,049 [WARNING] werkzeug:  * Debugger is active!
+2026-11-26 19:29:59,058 [INFO] werkzeug:  * Debugger PIN: 855-996-147
+2026-11-26 19:30:00,802 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-26 19:30:00,803 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-26 19:30:00,808 [INFO] werkzeug:  * Restarting with stat
+2026-11-26 19:30:03,029 [WARNING] werkzeug:  * Debugger is active!
+2026-11-26 19:30:03,035 [INFO] werkzeug:  * Debugger PIN: 855-996-147
+2026-11-26 19:38:21,583 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 19:38:21] "POST /api/v1/petani HTTP/1.1" 422 -
+2026-11-26 19:44:22,410 [ERROR] backend_error_logger: Unhandled Server Error pada GET /api/v1/auth-val/trigger-500-demo: division by zero
+Traceback (most recent call last):
+  File "C:\Users\HP 845 G7\Documents\Backend\Tugas\venv\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\HP 845 G7\Documents\Backend\Tugas\venv\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "c:\Users\HP 845 G7\Documents\Backend\Tugas\app\routes\validation_routes.py", line 62, in trigger_500_demo
+    hasil = 100 / 0
+            ~~~~^~~
+ZeroDivisionError: division by zero
+2026-11-26 19:44:22,417 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 19:44:22] "GET /api/v1/auth-val/trigger-500-demo HTTP/1.1" 500 -
+2026-11-26 20:09:34,542 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:09:34] "POST /api/v1/petani HTTP/1.1" 422 -
+2026-11-26 20:11:25,473 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:11:25] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 20:12:44,619 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:12:44] "POST /api/v1/tanaman HTTP/1.1" 404 -
+2026-11-26 20:14:22,331 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:14:22] "GET /api/v1/tanaman HTTP/1.1" 200 -
+2026-11-26 20:15:08,887 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:15:08] "POST /api/v1/tanaman HTTP/1.1" 201 -
+2026-11-26 20:17:24,760 [INFO] werkzeug:  * Detected change in 'c:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\routes\\tanaman_routes.py', reloading
+2026-11-26 20:17:25,251 [INFO] werkzeug:  * Restarting with stat
+2026-11-26 20:17:27,726 [WARNING] werkzeug:  * Debugger is active!
+2026-11-26 20:17:27,742 [INFO] werkzeug:  * Debugger PIN: 855-996-147
+2026-11-26 20:18:47,409 [INFO] werkzeug:  * Detected change in 'c:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\routes\\petani_routes.py', reloading
+2026-11-26 20:18:47,793 [INFO] werkzeug:  * Restarting with stat
+2026-11-26 20:18:50,181 [WARNING] werkzeug:  * Debugger is active!
+2026-11-26 20:18:50,189 [INFO] werkzeug:  * Debugger PIN: 855-996-147
+2026-11-26 20:19:10,331 [INFO] werkzeug:  * Detected change in 'c:\\Users\\HP 845 G7\\Documents\\Backend\\Tugas\\app\\routes\\lahan_routes.py', reloading
+2026-11-26 20:19:10,563 [INFO] werkzeug:  * Restarting with stat
+2026-11-26 20:19:12,907 [WARNING] werkzeug:  * Debugger is active!
+2026-11-26 20:19:12,916 [INFO] werkzeug:  * Debugger PIN: 855-996-147
+2026-11-26 20:19:15,878 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:19:15] "POST /api/v1/tanaman HTTP/1.1" 422 -
+2026-11-26 20:21:24,605 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:21:24] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 20:21:25,934 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:21:25] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 20:21:27,023 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:21:27] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 20:21:27,793 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:21:27] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 20:21:27,993 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:21:27] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 20:21:28,172 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:21:28] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 20:21:28,352 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:21:28] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 20:21:28,512 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:21:28] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 20:21:28,699 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:21:28] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 20:21:28,927 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:21:28] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-26 20:22:47,627 [ERROR] backend_error_logger: Unhandled Server Error pada GET /api/v1/auth-val/trigger-500-demo: division by zero
+Traceback (most recent call last):
+  File "C:\Users\HP 845 G7\Documents\Backend\Tugas\venv\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\HP 845 G7\Documents\Backend\Tugas\venv\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "c:\Users\HP 845 G7\Documents\Backend\Tugas\app\routes\validation_routes.py", line 62, in trigger_500_demo
+    hasil = 100 / 0
+            ~~~~^~~
+ZeroDivisionError: division by zero
+2026-11-26 20:22:47,632 [INFO] werkzeug: 127.0.0.1 - - [26/Nov/2026 20:22:47] "GET /api/v1/auth-val/trigger-500-demo HTTP/1.1" 500 -
+2026-11-30 08:11:13,444 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-30 08:11:13,445 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-30 08:11:13,448 [INFO] werkzeug:  * Restarting with stat
+2026-11-30 08:11:14,672 [WARNING] werkzeug:  * Debugger is active!
+2026-11-30 08:11:14,677 [INFO] werkzeug:  * Debugger PIN: 113-034-952
+2026-11-30 09:26:52,603 [INFO] werkzeug: 127.0.0.1 - - [30/Nov/2026 09:26:52] "GET /tanaman?page=1&per_page=5&search= HTTP/1.1" 404 -
+2026-11-30 09:35:09,575 [INFO] werkzeug: 127.0.0.1 - - [30/Nov/2026 09:35:09] "GET /tanaman?page=1&per_page=5&search= HTTP/1.1" 404 -
+2026-11-30 09:39:19,898 [INFO] werkzeug: 127.0.0.1 - - [30/Nov/2026 09:39:19] "GET /api/v1/tanaman?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-11-30 14:30:01,140 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-30 14:30:01,140 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-30 14:30:01,143 [INFO] werkzeug:  * Restarting with stat
+2026-11-30 14:30:02,366 [WARNING] werkzeug:  * Debugger is active!
+2026-11-30 14:30:02,370 [INFO] werkzeug:  * Debugger PIN: 113-034-952
+2026-11-30 15:00:49,446 [INFO] werkzeug: 127.0.0.1 - - [30/Nov/2026 15:00:49] "GET /api/v1/tanaman?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-11-30 15:03:57,822 [INFO] werkzeug: 127.0.0.1 - - [30/Nov/2026 15:03:57] "GET /api/v1/tanaman?page=1&per_page=5&search= HTTP/1.1" 200 -
